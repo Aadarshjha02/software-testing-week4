@@ -1,0 +1,145 @@
+{
+  "id": "1219a004-61a0-4816-8abc-6edf0fdc2691",
+  "version": "2.0",
+  "name": "SauceDemo Week4 FAIL",
+  "url": "https://www.saucedemo.com",
+  "tests": [
+    {
+      "id": "fbbd1772-2188-4557-ac77-ba5fb1f780a7",
+      "name": "Login and add to cart",
+      "commands": [
+        {
+          "id": "fd0295ae-4d57-4e79-882b-4ab11f124e63",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3209d192-9537-4e42-a707-c5f912a24d96",
+          "comment": "",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "99ac5b88-4af2-44cd-bad6-ae5fba2111c7",
+          "comment": "",
+          "command": "executeScript",
+          "target": "window.localStorage.clear();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f63bcc45-6a4f-45b6-a16c-0ac439c55f9f",
+          "comment": "",
+          "command": "click",
+          "target": "id=user-name",
+          "targets": [
+            [
+              "id=user-name",
+              "id"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "5bff302e-9102-488b-ab9b-bc7b1baa8e3e",
+          "comment": "",
+          "command": "type",
+          "target": "id=user-name",
+          "targets": [
+            [
+              "id=user-name",
+              "id"
+            ]
+          ],
+          "value": "standard_user"
+        },
+        {
+          "id": "1fed3d33-91f8-478c-96fc-31f9b403a4c3",
+          "comment": "",
+          "command": "click",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3c0efb01-2c64-4464-bc52-2e6a6c8c6ea1",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ]
+          ],
+          "value": "wrong123"
+        },
+        {
+          "id": "edb860a8-ffe7-4ab5-8e85-e6c914f49b0b",
+          "comment": "",
+          "command": "click",
+          "target": "id=login-button",
+          "targets": [
+            [
+              "id=login-button",
+              "id"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "98885144-6a40-40eb-8af1-463476e5c2ce",
+          "comment": "",
+          "command": "click",
+          "target": "id=add-to-cart-sauce-labs-backpack",
+          "targets": [
+            [
+              "id=add-to-cart-sauce-labs-backpack",
+              "id"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "4cd447ef-e387-4a10-9b60-41b30266fc30",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=.shopping_cart_badge",
+          "targets": [
+            [
+              "css=.shopping_cart_badge",
+              "css:finder"
+            ]
+          ],
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "d0c9082a-c0af-4548-9e5e-16c219d95fc5",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "fbbd1772-2188-4557-ac77-ba5fb1f780a7"
+      ]
+    }
+  ],
+  "urls": [
+    "https://www.saucedemo.com/"
+  ],
+  "plugins": []
+}
